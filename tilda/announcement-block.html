@@ -83,14 +83,19 @@
   max-width: 880px;
 }
 .ce-ann__p + .ce-ann__p { margin-top: 20px; }
-.ce-ann__p a {
+.ce-ann .ce-ann__p a {
   color: var(--ce-bordeaux);
   font-weight: 700;
-  text-decoration: none;
-  border-bottom: 2px solid var(--ce-ochre);
-  transition: background .2s;
+  background: var(--ce-ochre-light);
+  padding: 2px 8px;
+  border-radius: 4px;
+  text-decoration: underline;
+  text-decoration-color: var(--ce-bordeaux);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  transition: background .2s, color .2s;
 }
-.ce-ann__p a:hover { background: var(--ce-ochre-light); }
+.ce-ann .ce-ann__p a:hover { background: var(--ce-bordeaux); color: var(--ce-white); text-decoration-color: var(--ce-ochre); }
 
 /* Даты и место — карточки */
 .ce-ann__facts {
@@ -377,7 +382,7 @@
           <img src="https://static.tildacdn.com/tila3766-3036-4237-b465-376564363330/stanfood.png" alt="Логотип Гастроакадемии STANFOOD by METRO — партнёра Cheese Expo 2027" loading="lazy">
         </a>
         <div>
-          <p class="ce-ann__p ce-reveal">Ключевые события Cheese Expo 2027 пройдут в коллаборации с Гастроакадемией <a href="https://stanfood.ru/" target="_blank" rel="noopener">STANFOOD by METRO</a> — ведущим образовательным и экспертным центром страны в сфере HoReCa.</p>
+          <p class="ce-ann__p ce-reveal">Ключевые события Cheese Expo 2027 пройдут в коллаборации с Гастроакадемией <a href="https://stanfood.ru/" target="_blank" rel="noopener" style="color:#7d1a25;font-weight:700;background:#ddb260;padding:2px 8px;border-radius:4px;text-decoration:underline;text-decoration-color:#7d1a25;text-decoration-thickness:2px;text-underline-offset:3px;">STANFOOD by METRO&nbsp;↗</a> — ведущим образовательным и экспертным центром страны в сфере HoReCa.</p>
           <p class="ce-ann__p ce-reveal">STANFOOD by METRO — это пространство, где внедряются передовые технологии и объединяются ключевые игроки рынка. Проведение выставки на этой территории гарантирует устойчивый переход Cheese Expo в статус главного независимого центра компетенций сыродельческой отрасли.</p>
         </div>
       </div>
